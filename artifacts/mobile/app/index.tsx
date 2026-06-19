@@ -14,7 +14,7 @@
 
 // ── Your OCR.space API key ───────────────────────────────────────────────────
 // Sign up free at https://ocr.space/ocrapi and paste your key here.
-const API_KEY = "helloworld"; // ← replace with your own key
+const API_KEY = "K88725273488957";
 
 // ── Imports ──────────────────────────────────────────────────────────────────
 import React, { useCallback, useRef, useState } from "react";
