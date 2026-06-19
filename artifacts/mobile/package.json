@@ -57,6 +57,8 @@
   },
   "dependencies": {
     "expo-camera": "^17.0.10",
+    "expo-file-system": "^19.0.23",
+    "expo-image-manipulator": "^14.0.8",
     "expo-speech": "^14.0.8"
   }
 }
